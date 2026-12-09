@@ -20,7 +20,7 @@
 <!-- Profile Views & Live Counters -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=UtkuEfeGursoy&label=PROFILE%20VIEWS&color=E11D48&style=flat-square&base=100" alt="Views" />
-  <img src="https://img.shields.io/badge/Repositories-12-E11D48?style=flat-square&logo=github&logoColor=white&labelColor=0B0F19" alt="Repos" />
+  <img src="https://img.shields.io/badge/Repositories-14-E11D48?style=flat-square&logo=github&logoColor=white&labelColor=0B0F19" alt="Repos" />
   <img src="https://img.shields.io/badge/Contributions_2026-438-E11D48?style=flat-square&logo=git&logoColor=white&labelColor=0B0F19" alt="Contributions" />
 </p>
 
@@ -33,7 +33,7 @@
 <h2>YMH 219 — Nesne Tabanlı Programlama Proje Portföyü</h2>
 
 <p>
-  <strong>Fırat Üniversitesi · Yazılım Mühendisliği · C# 12 &amp; .NET 8.0 LTS Masaüstü Uygulamaları (6/6)</strong>
+  <strong>Fırat Üniversitesi · Yazılım Mühendisliği · C# 12 &amp; .NET 8.0 LTS Masaüstü Uygulamaları (8/8)</strong>
 </p>
 
 <p>
@@ -41,8 +41,9 @@
   <img src="https://img.shields.io/badge/C%23-12-239120?style=flat-square&logo=csharp&logoColor=white&labelColor=0B0F19" alt="C# 12" />
   <img src="https://img.shields.io/badge/UI-Windows%20Forms-0078D4?style=flat-square&logo=windows&logoColor=white&labelColor=0B0F19" alt="Windows Forms" />
   <img src="https://img.shields.io/badge/Vision-OpenCvSharp4-1E293B?style=flat-square&logo=opencv&logoColor=E11D48&labelColor=0B0F19" alt="OpenCvSharp4" />
+  <img src="https://img.shields.io/badge/ML-ML.NET%204.0-1E293B?style=flat-square&logo=dotnet&logoColor=E11D48&labelColor=0B0F19" alt="ML.NET 4.0" />
   <img src="https://img.shields.io/badge/Speech-Vosk%20tr--TR-1E293B?style=flat-square&logo=audiotechnica&logoColor=E11D48&labelColor=0B0F19" alt="Vosk tr-TR" />
-  <img src="https://img.shields.io/badge/Network-Async%20TCP%2FIP-1E293B?style=flat-square&logo=cloudflare&logoColor=E11D48&labelColor=0B0F19" alt="Async TCP/IP" />
+  <img src="https://img.shields.io/badge/API-REST_%26_Async_TCP-1E293B?style=flat-square&logo=cloudflare&logoColor=E11D48&labelColor=0B0F19" alt="REST and Async TCP" />
 </p>
 
 </div>
@@ -138,6 +139,36 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/UtkuEfeGursoy/YMH219-Translator">
+        <img src="https://raw.githubusercontent.com/UtkuEfeGursoy/YMH219-Translator/main/docs/screenshot-1.png" alt="07 · LinguaFlow — Çok Dilli Sözlük & Çeviri" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/UtkuEfeGursoy/YMH219-Translator">07 · LinguaFlow — Çok Dilli Sözlük &amp; Çeviri</a></strong>
+      <br />
+      <sub><code>HttpClient</code> ve <code>System.Text.Json</code> ile asenkron MyMemory API çevirisi, sözlük önerileri, kalıcı geçmiş, sesli okuma ve çevrimdışı hata yönetimi.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/MyMemory_API-Async_HttpClient-1E293B?style=flat-square&labelColor=0B0F19" alt="MyMemory REST API" />
+      <a href="https://github.com/UtkuEfeGursoy/YMH219-Translator">
+        <img src="https://img.shields.io/badge/Repo-%C4%B0ncele%20%E2%86%92-E11D48?style=flat-square&logo=github&logoColor=white" alt="YMH219-Translator İncele" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/UtkuEfeGursoy/YMH219-ImageClassifier">
+        <img src="https://raw.githubusercontent.com/UtkuEfeGursoy/YMH219-ImageClassifier/main/docs/screenshot-2.png" alt="08 · Cortex Vision — ML.NET Görüntü Sınıflandırma" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/UtkuEfeGursoy/YMH219-ImageClassifier">08 · Cortex Vision — ML.NET Sınıflandırma</a></strong>
+      <br />
+      <sub><code>Microsoft.ML</code> (<code>LbfgsMaximumEntropy</code>) ile 4 kategorili görüntü sınıflandırma, tüm sınıf olasılık çubukları, toplu klasör tahmini ve <code>.csv</code> raporlama.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/ML.NET_4.0-4_Class_Classifier-1E293B?style=flat-square&labelColor=0B0F19" alt="ML.NET 4.0 Classifier" />
+      <a href="https://github.com/UtkuEfeGursoy/YMH219-ImageClassifier">
+        <img src="https://img.shields.io/badge/Repo-%C4%B0ncele%20%E2%86%92-E11D48?style=flat-square&logo=github&logoColor=white" alt="YMH219-ImageClassifier İncele" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -183,6 +214,7 @@ Learning: Advanced System Design, Cloud Infra & Modern Web Stacks
 
 #### Tools, Infra & Frameworks
 <img src="https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/ML.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
