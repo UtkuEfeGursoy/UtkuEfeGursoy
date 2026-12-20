@@ -20,7 +20,7 @@
 <!-- Profile Views & Live Counters -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=UtkuEfeGursoy&label=PROFILE%20VIEWS&color=E11D48&style=flat-square&base=100" alt="Views" />
-  <img src="https://img.shields.io/badge/Repositories-14-E11D48?style=flat-square&logo=github&logoColor=white&labelColor=0B0F19" alt="Repos" />
+  <img src="https://img.shields.io/badge/Repositories-15-E11D48?style=flat-square&logo=github&logoColor=white&labelColor=0B0F19" alt="Repos" />
   <img src="https://img.shields.io/badge/Contributions_2026-438-E11D48?style=flat-square&logo=git&logoColor=white&labelColor=0B0F19" alt="Contributions" />
 </p>
 
@@ -33,7 +33,7 @@
 <h2>YMH 219 — Nesne Tabanlı Programlama Proje Portföyü</h2>
 
 <p>
-  <strong>Fırat Üniversitesi · Yazılım Mühendisliği · C# 12 &amp; .NET 8.0 LTS Masaüstü Uygulamaları (8/8)</strong>
+  <strong>Fırat Üniversitesi · Yazılım Mühendisliği · C# 12 &amp; .NET 8.0 LTS Masaüstü Uygulamaları (9/9)</strong>
 </p>
 
 <p>
@@ -42,6 +42,7 @@
   <img src="https://img.shields.io/badge/UI-Windows%20Forms-0078D4?style=flat-square&logo=windows&logoColor=white&labelColor=0B0F19" alt="Windows Forms" />
   <img src="https://img.shields.io/badge/Vision-OpenCvSharp4-1E293B?style=flat-square&logo=opencv&logoColor=E11D48&labelColor=0B0F19" alt="OpenCvSharp4" />
   <img src="https://img.shields.io/badge/ML-ML.NET%204.0-1E293B?style=flat-square&logo=dotnet&logoColor=E11D48&labelColor=0B0F19" alt="ML.NET 4.0" />
+  <img src="https://img.shields.io/badge/LLM-Ollama_%2F_OpenAI-1E293B?style=flat-square&logo=openai&logoColor=E11D48&labelColor=0B0F19" alt="LLM Ollama and OpenAI" />
   <img src="https://img.shields.io/badge/Speech-Vosk%20tr--TR-1E293B?style=flat-square&logo=audiotechnica&logoColor=E11D48&labelColor=0B0F19" alt="Vosk tr-TR" />
   <img src="https://img.shields.io/badge/API-REST_%26_Async_TCP-1E293B?style=flat-square&logo=cloudflare&logoColor=E11D48&labelColor=0B0F19" alt="REST and Async TCP" />
 </p>
@@ -166,6 +167,22 @@
       <img src="https://img.shields.io/badge/ML.NET_4.0-4_Class_Classifier-1E293B?style=flat-square&labelColor=0B0F19" alt="ML.NET 4.0 Classifier" />
       <a href="https://github.com/UtkuEfeGursoy/YMH219-ImageClassifier">
         <img src="https://img.shields.io/badge/Repo-%C4%B0ncele%20%E2%86%92-E11D48?style=flat-square&logo=github&logoColor=white" alt="YMH219-ImageClassifier İncele" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="100%" align="center" valign="top">
+      <a href="https://github.com/UtkuEfeGursoy/YMH219-Chatbot">
+        <img src="https://raw.githubusercontent.com/UtkuEfeGursoy/YMH219-Chatbot/main/docs/screenshot-1.png" alt="09 · Nexus AI — LLM ile Sohbet Botu (Chatbot)" width="680" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/UtkuEfeGursoy/YMH219-Chatbot">09 · Nexus AI — LLM ile Sohbet Botu (Chatbot)</a></strong>
+      <br />
+      <sub><code>HttpClient</code> ve <code>System.Text.Json</code> ile yerel <strong>Ollama</strong> veya <strong>OpenAI uyumlu bulut API</strong> üzerinden çok turlu bağlam koruyan sohbet, sistem rolü şablonları, <code>.json</code>/<code>.txt</code> geçmiş yönetimi ve güvenli çevrimdışı hata kontrolü.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/LLM_Chatbot-Ollama_%2F_OpenAI-1E293B?style=flat-square&labelColor=0B0F19" alt="LLM Chatbot" />
+      <a href="https://github.com/UtkuEfeGursoy/YMH219-Chatbot">
+        <img src="https://img.shields.io/badge/Repo-%C4%B0ncele%20%E2%86%92-E11D48?style=flat-square&logo=github&logoColor=white" alt="YMH219-Chatbot İncele" />
       </a>
     </td>
   </tr>
